@@ -1,4 +1,4 @@
-Welcome to the **Cobblemon Outbreaks Wiki**!
+Welcome to the **Cobblemon Outbreaks Wiki for version 1.21.1**!
 
 Cobblemon Outbreaks is a mod for Minecraft that introduces dynamic Pokémon outbreaks. This mod enhances gameplay by adding temporary Pokémon portals that spawn Pokémon waves, creating immersive world events.
 
