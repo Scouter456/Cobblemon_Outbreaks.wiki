@@ -50,6 +50,6 @@ Customize the sounds and messages for outbreaks.
 
 More in-depth guides and configuration options.
 
-If you need further support, check the [Cobblemon Outbreaks GitHub](https://github.com/Scouter456/CobblemonOutbreaks) for updates and discussions.
+If you need further support, check the [Cobblemon Outbreaks GitHub](https://github.com/Scouter456/Cobblemon_Outbreaks) for updates and discussions.
 
 
