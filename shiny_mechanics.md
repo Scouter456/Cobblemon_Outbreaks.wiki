@@ -17,5 +17,5 @@ Shiny Pokémon in Cobblemon Outbreaks can be customized per species, allowing fo
 }
 ```
 
-This example sets a **2% shiny chance** for a specific Pokémon using `CUSTOM` mode.
+This example sets a **1/1024 shiny chance** for a specific Pokémon using `CUSTOM` mode.
 
