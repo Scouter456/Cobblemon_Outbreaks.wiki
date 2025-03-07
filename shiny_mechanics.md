@@ -13,7 +13,7 @@ Shiny Pokémon in Cobblemon Outbreaks can be customized per species, allowing fo
 ```
 {
   "shiny_choice": "custom",
-  "shiny_chance": 0.02
+  "shiny_chance": 1024
 }
 ```
 
