@@ -18,8 +18,16 @@ OutbreakPortalSpawnBiomes determines which biomes allow or restrict outbreaks.
 {
   "outbreak_min_y": -10,
   "outbreak_max_y": 200,
-  "biome_settings": {}
+  "biome_settings": {
+    "biome": [
+      "#minecraft:is_jungle"
+    ],
+    "biome_blacklist": [
+      "#minecraft:is_badlands"
+    ]
+  }
 }
 ```
 
 This example allows outbreaks to spawn between Y-level -10 and 200.
+
