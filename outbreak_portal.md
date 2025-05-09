@@ -142,7 +142,7 @@ Each portal has several configurable properties:
           "id": "minecraft:diamond",
           "count": 5
         },
-        "chance": 0.5
+        "chance": 512
       }
     ],
     "experience_reward": 0
@@ -230,4 +230,4 @@ Each portal has several configurable properties:
 }
 ```
 
-This example portal spawns Pikachu in 3 waves with 5 Pokémon per wave, has a 5% custom shiny chance, and is classified as `RARE`.
+This example portal spawns Pikachu in 3 waves with 5 Pokémon per wave, has a 1/512 custom shiny chance, and is classified as `RARE`.
